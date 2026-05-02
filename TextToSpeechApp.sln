@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TextToSpeechApp", "TextToSpeechApp.csproj", "{A71BD172-A69A-473D-53FD-0E25E97CDD54}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A71BD172-A69A-473D-53FD-0E25E97CDD54}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A71BD172-A69A-473D-53FD-0E25E97CDD54}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A71BD172-A69A-473D-53FD-0E25E97CDD54}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A71BD172-A69A-473D-53FD-0E25E97CDD54}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3DA23C73-1170-49ED-873B-B2C12FE33085}
+	EndGlobalSection
+EndGlobal
